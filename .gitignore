@@ -1,0 +1,19 @@
+# Compilación y cachés
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.o
+*.out
+*.exe
+*.pdb
+*.ilk
+*.obj
+*.tlog
+*.vvp
+*.vcd
+.DS_Store
+.vscode/
+.vs/
